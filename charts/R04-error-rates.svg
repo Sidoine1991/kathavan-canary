@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+<rect width="100%" height="100%" fill="white"/>
+<text x="78" y="25" font-family="sans-serif" font-size="18">R04 (bad): 5xx error rate by minute</text>
+<line x1="78" y1="378.0" x2="770" y2="378.0" stroke="#dddddd"/>
+<text x="68" y="383.0" text-anchor="end" font-family="sans-serif" font-size="12">0.00%</text>
+<line x1="78" y1="294.8" x2="770" y2="294.8" stroke="#dddddd"/>
+<text x="68" y="299.8" text-anchor="end" font-family="sans-serif" font-size="12">0.49%</text>
+<line x1="78" y1="211.5" x2="770" y2="211.5" stroke="#dddddd"/>
+<text x="68" y="216.5" text-anchor="end" font-family="sans-serif" font-size="12">0.99%</text>
+<line x1="78" y1="128.2" x2="770" y2="128.2" stroke="#dddddd"/>
+<text x="68" y="133.2" text-anchor="end" font-family="sans-serif" font-size="12">1.48%</text>
+<line x1="78" y1="45.0" x2="770" y2="45.0" stroke="#dddddd"/>
+<text x="68" y="50.0" text-anchor="end" font-family="sans-serif" font-size="12">1.98%</text>
+<line x1="78" y1="45" x2="78" y2="378" stroke="#333"/>
+<line x1="78" y1="378" x2="770" y2="378" stroke="#333"/>
+<text x="424.0" y="422" text-anchor="middle" font-family="sans-serif" font-size="14">Minute</text>
+<text x="18" y="211.5" transform="rotate(-90 18 211.5)" text-anchor="middle" font-family="sans-serif" font-size="14">5xx error rate</text>
+<text x="78.0" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">0</text>
+<text x="193.3" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">1</text>
+<text x="308.7" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">2</text>
+<text x="424.0" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">3</text>
+<text x="539.3" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">4</text>
+<text x="654.7" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">5</text>
+<text x="770.0" y="400" text-anchor="middle" font-family="sans-serif" font-size="11">6</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="2.5" points="78.0,361.2 193.3,369.7 308.7,369.6 424.0,343.9 539.3,353.3 654.7,378.0 770.0,362.4"/>
+<polyline fill="none" stroke="#dc2626" stroke-width="2.5" points="78.0,378.0 193.3,224.3 308.7,378.0 424.0,210.6 539.3,89.1 654.7,169.5 770.0,88.4"/>
+<line x1="580" y1="27" x2="610" y2="27" stroke="#2563eb" stroke-width="3"/>
+<text x="617" y="32" font-family="sans-serif" font-size="13">Baseline</text>
+<line x1="690" y1="27" x2="720" y2="27" stroke="#dc2626" stroke-width="3"/>
+<text x="727" y="32" font-family="sans-serif" font-size="13">Canary</text>
+</svg>
